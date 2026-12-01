@@ -1,5 +1,5 @@
 -r requirements.txt
-pandas-stubs==3.0.5.260914
+pandas-stubs==3.1.0.261029
 pre-commit==4.7.0
-ty==0.0.91
-types-requests==2.33.0.20261006
+ty==0.0.109
+types-requests==2.33.0.20261030
